@@ -1,28 +1,49 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Shinchan Marker AR</title>
+<title>Shinchan VR World</title>
 <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
-<script src="https://cdn.jsdelivr.net/gh/AR-js-org/AR.js/aframe/build/aframe-ar.js"></script>
 </head>
 
-<body style="margin:0; overflow:hidden;">
+<body>
 
-<a-scene embedded arjs>
+<a-scene>
 
-<a-marker preset="hiro">
+<a-camera position="0 1.6 8"></a-camera>
+
+<a-sky color="#87CEEB"></a-sky>
+
+<a-light type="ambient" intensity="0.6"></a-light>
+<a-light type="directional" position="2 4 1"></a-light>
+
+<a-plane rotation="-90 0 0" width="100" height="100" color="#4CAF50"></a-plane>
 
 <a-entity
 gltf-model="shinchan.glb"
-position="0 0 0"
-scale="0.5 0.5 0.5"
+position="0 0 -5"
+scale="5 5 5"
 rotation="0 180 0"
 animation="property: rotation; to: 0 360 0; loop: true; dur: 8000">
 </a-entity>
 
-</a-marker>
+<a-cylinder position="6 1 -8" radius="0.3" height="2" color="#8B4513"></a-cylinder>
+<a-sphere position="6 3 -8" radius="1.5" color="green"></a-sphere>
 
-<a-entity camera></a-entity>
+<a-cylinder position="8 1 -12" radius="0.3" height="2" color="#8B4513"></a-cylinder>
+<a-sphere position="8 3 -12" radius="1.5" color="green"></a-sphere>
+
+<a-cylinder position="10 1 -9" radius="0.3" height="2" color="#8B4513"></a-cylinder>
+<a-sphere position="10 3 -9" radius="1.5" color="green"></a-sphere>
+
+<a-sphere position="15 20 -30" radius="3" color="yellow"></a-sphere>
+
+<a-text
+value="Welcome to Shinchan VR World"
+position="0 8 -2"
+align="center"
+color="black"
+scale="4 4 4">
+</a-text>
 
 </a-scene>
 
